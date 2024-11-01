@@ -1,4 +1,4 @@
-From the Journal of [Matteo ex Guernicus](Matteo Foscarini ex Guernicus)
+From the Journal of [Matteo Foscarini ex Guernicus](Matteo Foscarini ex Guernicus)
 
 **_Venezia 1339_**
 
