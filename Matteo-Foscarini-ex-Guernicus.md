@@ -1,5 +1,6 @@
-[Matteo Foscarini ex Guernicus](Matteo Foscarini ex Guernicus)
+# Matteo Foscarini ex Guernicus
 
-Journal Entries
+**Journal Entries**
 
-[Childhood](Childhood)
+[Childhood](Early Childhood)
+
