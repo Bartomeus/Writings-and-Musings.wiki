@@ -2,5 +2,5 @@
 
 **Journal Entries**
 
-[Childhood](Early Childhood)
+[Early Childhood](Childhood)
 
