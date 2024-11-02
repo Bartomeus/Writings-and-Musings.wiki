@@ -3,6 +3,7 @@ From the Journal of [Matteo Foscarini ex Guernicus](Matteo Foscarini ex Guernicu
 **_Venezia 1339_**
 
 **Early Childhood**
+1189 - 1194
 
 As I now look back across so many decades, my memories of those early years in Venice seem almost as distant and mysterious as the faerie tales my mother used to tell me. I was no older than five, yet some images are as vivid as freshly inked parchment: the canals stretching out like dark veins through the city, the water catching the glint of strange lights in the mist. Even as a child, I sensed that Venice was more than it appeared. Shadows flickered at the edges of my sight, shapes half-seen but never spoken of, as if the city held its own quiet secrets and would only share them with those who looked closely enough.
 
