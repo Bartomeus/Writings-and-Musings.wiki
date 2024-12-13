@@ -1,6 +1,6 @@
 **Journal Entries**
 
-[Early Childhood](Childhood)
+[Early Childhood](https://github.com/Bartomeus/Writings-and-Musings/wiki/Early-Childhood)
 
 [Childhood at Magvillus](https://github.com/Bartomeus/Writings-and-Musings/wiki/Childhood-at-Magvillus)
 
