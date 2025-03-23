@@ -2,7 +2,7 @@ Journal Entry
 
 Childhood at Magvillus
 
-1193 - 1199
+1193 - 1198
 
 I was only six years old when Justinianus arrived in Venice and swept me away from the life I had known. He was a magus of House Guernicus, his reputation a shadow that seemed to follow him wherever he went. There was an unspoken understanding that came with his presence, a gravity I sensed even then, but in truth, I did not know what he saw in me that day in the misted streets of Venice. Whatever it was, he gave no explanation as he led me to Magvillus, where he then left me in the care of tutors and tasks, rarely appearing in my daily life. Instead, he cast me into a world of study, expecting, it seemed, that I would make something of myself with little more than the silent weight of his expectation.
 
