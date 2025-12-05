@@ -1,9 +1,9 @@
-**The Oak Circle**
+**The Oak Circle** 
+
 **Autumn 1015**
+
 _To my most patient and long-suffering mistress in the Arts, Mildred ex Merinita,_
 _from your wayward thorn of an apprentice, now styled Thomas Myddleton of Merinita,_
-
-To my patient mater, Mildred of Merinita, whose lessons still guide my wavering steps,
 
 I promised you, when we parted, that I would write once I had found a place where folk did not try to kill me every other day. It has taken rather longer than I expected. You will be pleased to hear that I am not dead, not marched, and not even lost in some regio loop, though there were moments when any of the three seemed possible. I have also made an extraordinary set of friends among the nisse who tend our goats here at the Oak Circle, quick clever folk with bright eyes and bright mischief. They have adopted me, or I them, though it is never clear with faerie kin who chooses whom. They consider me amusing, which I count as a victory.
 
